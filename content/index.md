@@ -1,7 +1,7 @@
 ---
-title: Главная
+title: The Map Of Psychopathy
 ---
 
-# Welcome to the Psychomap
+# Welcome to The Map Of Psychopathy
 
 This is the index page.
