@@ -1,3 +1,3 @@
 #!/bin/bash
 
-npx quartz sync
+npx quartz sync --no-pull
