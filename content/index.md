@@ -6,4 +6,3 @@ title: The Map Of Psychopathy
 
 This is the index page.
 
-![[Psychopathy.pdf]]
