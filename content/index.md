@@ -1,8 +1,21 @@
 ---
-title: The Map Of Psychopathy
+type: atlas
+tags: [index, psychopathy/mapping]
 ---
+# 🗺️ MOC: [[Topic Name]]
 
-# Welcome to The Map Of Psychopathy
+## 📌 Core Pillar
+- [[Concept_A]]
+- [[Concept_B]]
 
-This is the index page.
+## 🧬 Scientific Branches
+- **Biology:** [[Biological_Node]]
+- **Genetics:** [[Genetic_Node]]
 
+## 🔍 Deep Dives
+- [[Specific_Subtype_X]]
+- [[Specific_Subtype_Y]]
+
+---
+> [!info] Graph Utility
+> This note serves as a "hub." In Graph View, this should be a massive central node.
